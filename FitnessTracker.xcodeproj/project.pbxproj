@@ -6,6 +6,66 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		8E8056A22F38DA1B000AEB5E /* FitnessTrackerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E8056A02F38DA1B000AEB5E /* FitnessTrackerTests.swift */; };
+		8E8056A62F38DA1B000AEB5E /* FitnessTrackerUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E8056A32F38DA1B000AEB5E /* FitnessTrackerUITests.swift */; };
+		8E8056A72F38DA1B000AEB5E /* FitnessTrackerUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E8056A42F38DA1B000AEB5E /* FitnessTrackerUITestsLaunchTests.swift */; };
+		8E8056AD2F38DA1B000AEB5E /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E8056A92F38DA1B000AEB5E /* MainView.swift */; };
+		8E8056AE2F38DA1B000AEB5E /* FitnessTrackerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E8056AA2F38DA1B000AEB5E /* FitnessTrackerApp.swift */; };
+		8E8056AF2F38DA1B000AEB5E /* TrainingSet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E8056AB2F38DA1B000AEB5E /* TrainingSet.swift */; };
+		8E8056B02F38DA1B000AEB5E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8E8056A82F38DA1B000AEB5E /* Assets.xcassets */; };
+		8E8056B72F38DA7F000AEB5E /* AddNewEntryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E8056B62F38DA7F000AEB5E /* AddNewEntryView.swift */; };
+		8E8056B82F38DA7F000AEB5E /* AddNewEntryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E8056B62F38DA7F000AEB5E /* AddNewEntryView.swift */; };
+		8E8056B92F38DA7F000AEB5E /* AddNewEntryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E8056B62F38DA7F000AEB5E /* AddNewEntryView.swift */; };
+		8E8056BB2F38DA8D000AEB5E /* MainViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E8056BA2F38DA8D000AEB5E /* MainViewModel.swift */; };
+		8E8056BC2F38DA8D000AEB5E /* MainViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E8056BA2F38DA8D000AEB5E /* MainViewModel.swift */; };
+		8E8056BD2F38DA8D000AEB5E /* MainViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E8056BA2F38DA8D000AEB5E /* MainViewModel.swift */; };
+		8E8056D22F38E253000AEB5E /* TrainingSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E8056D12F38E253000AEB5E /* TrainingSession.swift */; };
+		8E8056D32F38E253000AEB5E /* TrainingSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E8056D12F38E253000AEB5E /* TrainingSession.swift */; };
+		8E8056D42F38E253000AEB5E /* TrainingSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E8056D12F38E253000AEB5E /* TrainingSession.swift */; };
+		8E8056D62F38E35F000AEB5E /* ExercisesModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E8056D52F38E35F000AEB5E /* ExercisesModel.swift */; };
+		8E8056D72F38E35F000AEB5E /* ExercisesModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E8056D52F38E35F000AEB5E /* ExercisesModel.swift */; };
+		8E8056D82F38E35F000AEB5E /* ExercisesModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E8056D52F38E35F000AEB5E /* ExercisesModel.swift */; };
+		8E8056DA2F38E4A4000AEB5E /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 8E8056D92F38E4A4000AEB5E /* Localizable.xcstrings */; };
+		8E8056DB2F38E4A4000AEB5E /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 8E8056D92F38E4A4000AEB5E /* Localizable.xcstrings */; };
+		8E8056DC2F38E4A4000AEB5E /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 8E8056D92F38E4A4000AEB5E /* Localizable.xcstrings */; };
+		8E8056DE2F38EE34000AEB5E /* MuscleGroupModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E8056DD2F38EE34000AEB5E /* MuscleGroupModel.swift */; };
+		8E8056DF2F38EE34000AEB5E /* MuscleGroupModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E8056DD2F38EE34000AEB5E /* MuscleGroupModel.swift */; };
+		8E8056E02F38EE34000AEB5E /* MuscleGroupModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E8056DD2F38EE34000AEB5E /* MuscleGroupModel.swift */; };
+		8E8056E22F38EE46000AEB5E /* MuscleGroup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E8056E12F38EE46000AEB5E /* MuscleGroup.swift */; };
+		8E8056E32F38EE46000AEB5E /* MuscleGroup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E8056E12F38EE46000AEB5E /* MuscleGroup.swift */; };
+		8E8056E42F38EE46000AEB5E /* MuscleGroup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E8056E12F38EE46000AEB5E /* MuscleGroup.swift */; };
+		8E8056E72F390E24000AEB5E /* TrainingHistory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E8056E62F390E24000AEB5E /* TrainingHistory.swift */; };
+		8E8056E82F390E24000AEB5E /* TrainingHistory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E8056E62F390E24000AEB5E /* TrainingHistory.swift */; };
+		8E8056E92F390E24000AEB5E /* TrainingHistory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E8056E62F390E24000AEB5E /* TrainingHistory.swift */; };
+		8E8056EE2F391B83000AEB5E /* Injected.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E8056EC2F391B83000AEB5E /* Injected.swift */; };
+		8E8056EF2F391B83000AEB5E /* DI+Core.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E8056EA2F391B83000AEB5E /* DI+Core.swift */; };
+		8E8056F02F391B83000AEB5E /* DIContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E8056EB2F391B83000AEB5E /* DIContainer.swift */; };
+		8E8056F12F391B83000AEB5E /* Injected.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E8056EC2F391B83000AEB5E /* Injected.swift */; };
+		8E8056F22F391B83000AEB5E /* DI+Core.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E8056EA2F391B83000AEB5E /* DI+Core.swift */; };
+		8E8056F32F391B83000AEB5E /* DIContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E8056EB2F391B83000AEB5E /* DIContainer.swift */; };
+		8E8056F42F391B83000AEB5E /* Injected.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E8056EC2F391B83000AEB5E /* Injected.swift */; };
+		8E8056F52F391B83000AEB5E /* DI+Core.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E8056EA2F391B83000AEB5E /* DI+Core.swift */; };
+		8E8056F62F391B83000AEB5E /* DIContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E8056EB2F391B83000AEB5E /* DIContainer.swift */; };
+		8E8056F92F391B8D000AEB5E /* Swinject in Frameworks */ = {isa = PBXBuildFile; productRef = 8E8056F82F391B8D000AEB5E /* Swinject */; };
+		8E8056FE2F391BA3000AEB5E /* TrainingHistory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E8056E62F390E24000AEB5E /* TrainingHistory.swift */; };
+		8E8056FF2F391BA3000AEB5E /* MuscleGroupModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E8056DD2F38EE34000AEB5E /* MuscleGroupModel.swift */; };
+		8E8057002F391BA3000AEB5E /* MainViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E8056BA2F38DA8D000AEB5E /* MainViewModel.swift */; };
+		8E8057012F391BA3000AEB5E /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E8056A92F38DA1B000AEB5E /* MainView.swift */; };
+		8E8057022F391BA3000AEB5E /* TrainingSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E8056D12F38E253000AEB5E /* TrainingSession.swift */; };
+		8E8057032F391BA3000AEB5E /* AddNewEntryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E8056B62F38DA7F000AEB5E /* AddNewEntryView.swift */; };
+		8E8057042F391BA3000AEB5E /* ExercisesModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E8056D52F38E35F000AEB5E /* ExercisesModel.swift */; };
+		8E8057052F391BA3000AEB5E /* FitnessTrackerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E8056AA2F38DA1B000AEB5E /* FitnessTrackerApp.swift */; };
+		8E8057062F391BA3000AEB5E /* TrainingSet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E8056AB2F38DA1B000AEB5E /* TrainingSet.swift */; };
+		8E8057072F391BA3000AEB5E /* MuscleGroup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E8056E12F38EE46000AEB5E /* MuscleGroup.swift */; };
+		8E8057082F391BA3000AEB5E /* Injected.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E8056EC2F391B83000AEB5E /* Injected.swift */; };
+		8E8057092F391BA3000AEB5E /* DI+Core.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E8056EA2F391B83000AEB5E /* DI+Core.swift */; };
+		8E80570A2F391BA3000AEB5E /* DIContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E8056EB2F391B83000AEB5E /* DIContainer.swift */; };
+		8E80570C2F391BA3000AEB5E /* Swinject in Frameworks */ = {isa = PBXBuildFile; productRef = 8E8056FB2F391BA3000AEB5E /* Swinject */; };
+		8E80570E2F391BA3000AEB5E /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 8E8056D92F38E4A4000AEB5E /* Localizable.xcstrings */; };
+		8E80570F2F391BA3000AEB5E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8E8056A82F38DA1B000AEB5E /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		8E8056842F38D9B7000AEB5E /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,31 +87,33 @@
 		8E8056742F38D9B5000AEB5E /* FitnessTracker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FitnessTracker.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		8E8056832F38D9B7000AEB5E /* FitnessTrackerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FitnessTrackerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		8E80568D2F38D9B7000AEB5E /* FitnessTrackerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FitnessTrackerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8E8056A02F38DA1B000AEB5E /* FitnessTrackerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessTrackerTests.swift; sourceTree = "<group>"; };
+		8E8056A32F38DA1B000AEB5E /* FitnessTrackerUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessTrackerUITests.swift; sourceTree = "<group>"; };
+		8E8056A42F38DA1B000AEB5E /* FitnessTrackerUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessTrackerUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		8E8056A82F38DA1B000AEB5E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		8E8056A92F38DA1B000AEB5E /* MainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainView.swift; sourceTree = "<group>"; };
+		8E8056AA2F38DA1B000AEB5E /* FitnessTrackerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FitnessTrackerApp.swift; sourceTree = "<group>"; };
+		8E8056AB2F38DA1B000AEB5E /* TrainingSet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainingSet.swift; sourceTree = "<group>"; };
+		8E8056B62F38DA7F000AEB5E /* AddNewEntryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddNewEntryView.swift; sourceTree = "<group>"; };
+		8E8056BA2F38DA8D000AEB5E /* MainViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainViewModel.swift; sourceTree = "<group>"; };
+		8E8056D12F38E253000AEB5E /* TrainingSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainingSession.swift; sourceTree = "<group>"; };
+		8E8056D52F38E35F000AEB5E /* ExercisesModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExercisesModel.swift; sourceTree = "<group>"; };
+		8E8056D92F38E4A4000AEB5E /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		8E8056DD2F38EE34000AEB5E /* MuscleGroupModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MuscleGroupModel.swift; sourceTree = "<group>"; };
+		8E8056E12F38EE46000AEB5E /* MuscleGroup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MuscleGroup.swift; sourceTree = "<group>"; };
+		8E8056E62F390E24000AEB5E /* TrainingHistory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainingHistory.swift; sourceTree = "<group>"; };
+		8E8056EA2F391B83000AEB5E /* DI+Core.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DI+Core.swift"; sourceTree = "<group>"; };
+		8E8056EB2F391B83000AEB5E /* DIContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DIContainer.swift; sourceTree = "<group>"; };
+		8E8056EC2F391B83000AEB5E /* Injected.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Injected.swift; sourceTree = "<group>"; };
+		8E8057132F391BA3000AEB5E /* FitnessTracker_Development.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FitnessTracker_Development.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		8E8056762F38D9B5000AEB5E /* FitnessTracker */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = FitnessTracker;
-			sourceTree = "<group>";
-		};
-		8E8056862F38D9B7000AEB5E /* FitnessTrackerTests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = FitnessTrackerTests;
-			sourceTree = "<group>";
-		};
-		8E8056902F38D9B7000AEB5E /* FitnessTrackerUITests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = FitnessTrackerUITests;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		8E8056712F38D9B5000AEB5E /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				8E8056F92F391B8D000AEB5E /* Swinject in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -69,15 +131,23 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		8E80570B2F391BA3000AEB5E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8E80570C2F391BA3000AEB5E /* Swinject in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
 		8E80566B2F38D9B5000AEB5E = {
 			isa = PBXGroup;
 			children = (
-				8E8056762F38D9B5000AEB5E /* FitnessTracker */,
-				8E8056862F38D9B7000AEB5E /* FitnessTrackerTests */,
-				8E8056902F38D9B7000AEB5E /* FitnessTrackerUITests */,
+				8E8056AC2F38DA1B000AEB5E /* FitnessTracker */,
+				8E8056A12F38DA1B000AEB5E /* FitnessTrackerTests */,
+				8E8056A52F38DA1B000AEB5E /* FitnessTrackerUITests */,
 				8E8056752F38D9B5000AEB5E /* Products */,
 			);
 			sourceTree = "<group>";
@@ -88,8 +158,112 @@
 				8E8056742F38D9B5000AEB5E /* FitnessTracker.app */,
 				8E8056832F38D9B7000AEB5E /* FitnessTrackerTests.xctest */,
 				8E80568D2F38D9B7000AEB5E /* FitnessTrackerUITests.xctest */,
+				8E8057132F391BA3000AEB5E /* FitnessTracker_Development.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		8E8056A12F38DA1B000AEB5E /* FitnessTrackerTests */ = {
+			isa = PBXGroup;
+			children = (
+				8E8056A02F38DA1B000AEB5E /* FitnessTrackerTests.swift */,
+			);
+			path = FitnessTrackerTests;
+			sourceTree = "<group>";
+		};
+		8E8056A52F38DA1B000AEB5E /* FitnessTrackerUITests */ = {
+			isa = PBXGroup;
+			children = (
+				8E8056A32F38DA1B000AEB5E /* FitnessTrackerUITests.swift */,
+				8E8056A42F38DA1B000AEB5E /* FitnessTrackerUITestsLaunchTests.swift */,
+			);
+			path = FitnessTrackerUITests;
+			sourceTree = "<group>";
+		};
+		8E8056AC2F38DA1B000AEB5E /* FitnessTracker */ = {
+			isa = PBXGroup;
+			children = (
+				8E8056AA2F38DA1B000AEB5E /* FitnessTrackerApp.swift */,
+				8E8056B42F38DA4F000AEB5E /* Views&ViewModels */,
+				8E8056B32F38DA4B000AEB5E /* Models */,
+				8E8056B22F38DA37000AEB5E /* SwiftData Models */,
+				8E8056D02F38DFED000AEB5E /* Managers */,
+				8E8056B12F38DA24000AEB5E /* Resources */,
+			);
+			path = FitnessTracker;
+			sourceTree = "<group>";
+		};
+		8E8056B12F38DA24000AEB5E /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				8E8056A82F38DA1B000AEB5E /* Assets.xcassets */,
+				8E8056D92F38E4A4000AEB5E /* Localizable.xcstrings */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		8E8056B22F38DA37000AEB5E /* SwiftData Models */ = {
+			isa = PBXGroup;
+			children = (
+				8E8056D52F38E35F000AEB5E /* ExercisesModel.swift */,
+				8E8056DD2F38EE34000AEB5E /* MuscleGroupModel.swift */,
+				8E8056AB2F38DA1B000AEB5E /* TrainingSet.swift */,
+				8E8056D12F38E253000AEB5E /* TrainingSession.swift */,
+				8E8056E62F390E24000AEB5E /* TrainingHistory.swift */,
+			);
+			path = "SwiftData Models";
+			sourceTree = "<group>";
+		};
+		8E8056B32F38DA4B000AEB5E /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				8E8056E12F38EE46000AEB5E /* MuscleGroup.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		8E8056B42F38DA4F000AEB5E /* Views&ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				8E8056BF2F38DAA5000AEB5E /* MainView */,
+				8E8056E52F38EF7E000AEB5E /* AddNewEntry */,
+			);
+			path = "Views&ViewModels";
+			sourceTree = "<group>";
+		};
+		8E8056BF2F38DAA5000AEB5E /* MainView */ = {
+			isa = PBXGroup;
+			children = (
+				8E8056A92F38DA1B000AEB5E /* MainView.swift */,
+				8E8056BA2F38DA8D000AEB5E /* MainViewModel.swift */,
+			);
+			path = MainView;
+			sourceTree = "<group>";
+		};
+		8E8056D02F38DFED000AEB5E /* Managers */ = {
+			isa = PBXGroup;
+			children = (
+				8E8056ED2F391B83000AEB5E /* DependencyInjection */,
+			);
+			path = Managers;
+			sourceTree = "<group>";
+		};
+		8E8056E52F38EF7E000AEB5E /* AddNewEntry */ = {
+			isa = PBXGroup;
+			children = (
+				8E8056B62F38DA7F000AEB5E /* AddNewEntryView.swift */,
+			);
+			path = AddNewEntry;
+			sourceTree = "<group>";
+		};
+		8E8056ED2F391B83000AEB5E /* DependencyInjection */ = {
+			isa = PBXGroup;
+			children = (
+				8E8056EA2F391B83000AEB5E /* DI+Core.swift */,
+				8E8056EB2F391B83000AEB5E /* DIContainer.swift */,
+				8E8056EC2F391B83000AEB5E /* Injected.swift */,
+			);
+			path = DependencyInjection;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -107,11 +281,9 @@
 			);
 			dependencies = (
 			);
-			fileSystemSynchronizedGroups = (
-				8E8056762F38D9B5000AEB5E /* FitnessTracker */,
-			);
 			name = FitnessTracker;
 			packageProductDependencies = (
+				8E8056F82F391B8D000AEB5E /* Swinject */,
 			);
 			productName = FitnessTracker;
 			productReference = 8E8056742F38D9B5000AEB5E /* FitnessTracker.app */;
@@ -129,9 +301,6 @@
 			);
 			dependencies = (
 				8E8056852F38D9B7000AEB5E /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				8E8056862F38D9B7000AEB5E /* FitnessTrackerTests */,
 			);
 			name = FitnessTrackerTests;
 			packageProductDependencies = (
@@ -153,15 +322,32 @@
 			dependencies = (
 				8E80568F2F38D9B7000AEB5E /* PBXTargetDependency */,
 			);
-			fileSystemSynchronizedGroups = (
-				8E8056902F38D9B7000AEB5E /* FitnessTrackerUITests */,
-			);
 			name = FitnessTrackerUITests;
 			packageProductDependencies = (
 			);
 			productName = FitnessTrackerUITests;
 			productReference = 8E80568D2F38D9B7000AEB5E /* FitnessTrackerUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		8E8056FA2F391BA3000AEB5E /* FitnessTracker_Development */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8E8057102F391BA3000AEB5E /* Build configuration list for PBXNativeTarget "FitnessTracker_Development" */;
+			buildPhases = (
+				8E8056FD2F391BA3000AEB5E /* Sources */,
+				8E80570B2F391BA3000AEB5E /* Frameworks */,
+				8E80570D2F391BA3000AEB5E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FitnessTracker_Development;
+			packageProductDependencies = (
+				8E8056FB2F391BA3000AEB5E /* Swinject */,
+			);
+			productName = FitnessTracker;
+			productReference = 8E8057132F391BA3000AEB5E /* FitnessTracker_Development.app */;
+			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
 
@@ -191,16 +377,20 @@
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				en,
-				Base,
+				ru,
 			);
 			mainGroup = 8E80566B2F38D9B5000AEB5E;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				8E8056F72F391B8D000AEB5E /* XCRemoteSwiftPackageReference "Swinject" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 8E8056752F38D9B5000AEB5E /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				8E8056732F38D9B5000AEB5E /* FitnessTracker */,
+				8E8056FA2F391BA3000AEB5E /* FitnessTracker_Development */,
 				8E8056822F38D9B7000AEB5E /* FitnessTrackerTests */,
 				8E80568C2F38D9B7000AEB5E /* FitnessTrackerUITests */,
 			);
@@ -212,6 +402,8 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				8E8056DA2F38E4A4000AEB5E /* Localizable.xcstrings in Resources */,
+				8E8056B02F38DA1B000AEB5E /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -219,6 +411,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				8E8056DB2F38E4A4000AEB5E /* Localizable.xcstrings in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -226,6 +419,16 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				8E8056DC2F38E4A4000AEB5E /* Localizable.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8E80570D2F391BA3000AEB5E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8E80570E2F391BA3000AEB5E /* Localizable.xcstrings in Resources */,
+				8E80570F2F391BA3000AEB5E /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -236,6 +439,19 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				8E8056E82F390E24000AEB5E /* TrainingHistory.swift in Sources */,
+				8E8056E02F38EE34000AEB5E /* MuscleGroupModel.swift in Sources */,
+				8E8056BB2F38DA8D000AEB5E /* MainViewModel.swift in Sources */,
+				8E8056AD2F38DA1B000AEB5E /* MainView.swift in Sources */,
+				8E8056D22F38E253000AEB5E /* TrainingSession.swift in Sources */,
+				8E8056B72F38DA7F000AEB5E /* AddNewEntryView.swift in Sources */,
+				8E8056D62F38E35F000AEB5E /* ExercisesModel.swift in Sources */,
+				8E8056AE2F38DA1B000AEB5E /* FitnessTrackerApp.swift in Sources */,
+				8E8056AF2F38DA1B000AEB5E /* TrainingSet.swift in Sources */,
+				8E8056E42F38EE46000AEB5E /* MuscleGroup.swift in Sources */,
+				8E8056EE2F391B83000AEB5E /* Injected.swift in Sources */,
+				8E8056EF2F391B83000AEB5E /* DI+Core.swift in Sources */,
+				8E8056F02F391B83000AEB5E /* DIContainer.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -243,6 +459,17 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				8E8056DE2F38EE34000AEB5E /* MuscleGroupModel.swift in Sources */,
+				8E8056D32F38E253000AEB5E /* TrainingSession.swift in Sources */,
+				8E8056A22F38DA1B000AEB5E /* FitnessTrackerTests.swift in Sources */,
+				8E8056E32F38EE46000AEB5E /* MuscleGroup.swift in Sources */,
+				8E8056B82F38DA7F000AEB5E /* AddNewEntryView.swift in Sources */,
+				8E8056D72F38E35F000AEB5E /* ExercisesModel.swift in Sources */,
+				8E8056F42F391B83000AEB5E /* Injected.swift in Sources */,
+				8E8056F52F391B83000AEB5E /* DI+Core.swift in Sources */,
+				8E8056F62F391B83000AEB5E /* DIContainer.swift in Sources */,
+				8E8056E92F390E24000AEB5E /* TrainingHistory.swift in Sources */,
+				8E8056BC2F38DA8D000AEB5E /* MainViewModel.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -250,6 +477,38 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				8E8056E72F390E24000AEB5E /* TrainingHistory.swift in Sources */,
+				8E8056D42F38E253000AEB5E /* TrainingSession.swift in Sources */,
+				8E8056D82F38E35F000AEB5E /* ExercisesModel.swift in Sources */,
+				8E8056E22F38EE46000AEB5E /* MuscleGroup.swift in Sources */,
+				8E8056A62F38DA1B000AEB5E /* FitnessTrackerUITests.swift in Sources */,
+				8E8056DF2F38EE34000AEB5E /* MuscleGroupModel.swift in Sources */,
+				8E8056F12F391B83000AEB5E /* Injected.swift in Sources */,
+				8E8056F22F391B83000AEB5E /* DI+Core.swift in Sources */,
+				8E8056F32F391B83000AEB5E /* DIContainer.swift in Sources */,
+				8E8056B92F38DA7F000AEB5E /* AddNewEntryView.swift in Sources */,
+				8E8056A72F38DA1B000AEB5E /* FitnessTrackerUITestsLaunchTests.swift in Sources */,
+				8E8056BD2F38DA8D000AEB5E /* MainViewModel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8E8056FD2F391BA3000AEB5E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8E8056FE2F391BA3000AEB5E /* TrainingHistory.swift in Sources */,
+				8E8056FF2F391BA3000AEB5E /* MuscleGroupModel.swift in Sources */,
+				8E8057002F391BA3000AEB5E /* MainViewModel.swift in Sources */,
+				8E8057012F391BA3000AEB5E /* MainView.swift in Sources */,
+				8E8057022F391BA3000AEB5E /* TrainingSession.swift in Sources */,
+				8E8057032F391BA3000AEB5E /* AddNewEntryView.swift in Sources */,
+				8E8057042F391BA3000AEB5E /* ExercisesModel.swift in Sources */,
+				8E8057052F391BA3000AEB5E /* FitnessTrackerApp.swift in Sources */,
+				8E8057062F391BA3000AEB5E /* TrainingSet.swift in Sources */,
+				8E8057072F391BA3000AEB5E /* MuscleGroup.swift in Sources */,
+				8E8057082F391BA3000AEB5E /* Injected.swift in Sources */,
+				8E8057092F391BA3000AEB5E /* DI+Core.swift in Sources */,
+				8E80570A2F391BA3000AEB5E /* DIContainer.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -329,6 +588,7 @@
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
 			name = Debug;
@@ -386,6 +646,7 @@
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
 				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
 				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
@@ -400,11 +661,12 @@
 				DEVELOPMENT_TEAM = GL7FYSJWYR;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -413,12 +675,16 @@
 				PRODUCT_BUNDLE_IDENTIFIER = com.Daedalus.FitnessTracker;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
 		};
@@ -432,11 +698,12 @@
 				DEVELOPMENT_TEAM = GL7FYSJWYR;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -445,12 +712,16 @@
 				PRODUCT_BUNDLE_IDENTIFIER = com.Daedalus.FitnessTracker;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
 		};
@@ -467,11 +738,15 @@
 				PRODUCT_BUNDLE_IDENTIFIER = com.Daedalus.FitnessTrackerTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FitnessTracker.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FitnessTracker";
 			};
 			name = Debug;
@@ -489,11 +764,15 @@
 				PRODUCT_BUNDLE_IDENTIFIER = com.Daedalus.FitnessTrackerTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FitnessTracker.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FitnessTracker";
 			};
 			name = Release;
@@ -509,11 +788,15 @@
 				PRODUCT_BUNDLE_IDENTIFIER = com.Daedalus.FitnessTrackerUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 				TEST_TARGET_NAME = FitnessTracker;
 			};
 			name = Debug;
@@ -529,12 +812,92 @@
 				PRODUCT_BUNDLE_IDENTIFIER = com.Daedalus.FitnessTrackerUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 				TEST_TARGET_NAME = FitnessTracker;
+			};
+			name = Release;
+		};
+		8E8057112F391BA3000AEB5E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = GL7FYSJWYR;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_SWIFT_FLAGS = "-D Development_mode";
+				PRODUCT_BUNDLE_IDENTIFIER = com.Daedalus.FitnessTracker;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		8E8057122F391BA3000AEB5E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = GL7FYSJWYR;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_SWIFT_FLAGS = "-D Development_mode";
+				PRODUCT_BUNDLE_IDENTIFIER = com.Daedalus.FitnessTracker;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
 		};
@@ -577,7 +940,48 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		8E8057102F391BA3000AEB5E /* Build configuration list for PBXNativeTarget "FitnessTracker_Development" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8E8057112F391BA3000AEB5E /* Debug */,
+				8E8057122F391BA3000AEB5E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		8E8056F72F391B8D000AEB5E /* XCRemoteSwiftPackageReference "Swinject" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Swinject/Swinject";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.10.0;
+			};
+		};
+		8E8056FC2F391BA3000AEB5E /* XCRemoteSwiftPackageReference "Swinject" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Swinject/Swinject";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.10.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		8E8056F82F391B8D000AEB5E /* Swinject */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8E8056F72F391B8D000AEB5E /* XCRemoteSwiftPackageReference "Swinject" */;
+			productName = Swinject;
+		};
+		8E8056FB2F391BA3000AEB5E /* Swinject */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8E8056FC2F391BA3000AEB5E /* XCRemoteSwiftPackageReference "Swinject" */;
+			productName = Swinject;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 8E80566C2F38D9B5000AEB5E /* Project object */;
 }
