@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<model type="com.apple.IDECoreDataModeler.DataModel" documentVersion="1.0" lastSavedToolsVersion="24512" systemVersion="25C56" minimumToolsVersion="Automatic" sourceLanguage="Swift" usedWithSwiftData="YES" userDefinedModelVersionIdentifier="">
+    <entity name="ExercisesModel" representedClassName="ExercisesModel" syncable="YES" codeGenerationType="class">
+        <attribute name="exerciseName" optional="YES" attributeType="String"/>
+        <relationship name="exercise" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="TrainingSet" inverseName="exercise" inverseEntity="TrainingSet"/>
+    </entity>
+    <entity name="MuscleGroupModel" representedClassName="MuscleGroupModel" syncable="YES" codeGenerationType="class">
+        <attribute name="muscleGroup" optional="YES" attributeType="Decimal" defaultValueString="0"/>
+        <relationship name="muscle" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="TrainingSet" inverseName="muscleGroup" inverseEntity="TrainingSet"/>
+    </entity>
+    <entity name="TrainingHistory" representedClassName="TrainingHistory" syncable="YES" codeGenerationType="class">
+        <relationship name="sessionItems" toMany="YES" deletionRule="Cascade" ordered="YES" destinationEntity="TrainingSession" inverseName="session" inverseEntity="TrainingSession"/>
+    </entity>
+    <entity name="TrainingSession" representedClassName="TrainingSession" syncable="YES" codeGenerationType="class">
+        <attribute name="endDate" optional="YES" attributeType="Date" usesScalarValueType="NO"/>
+        <attribute name="id" optional="YES" attributeType="UUID" usesScalarValueType="NO"/>
+        <attribute name="startDate" optional="YES" attributeType="Date" usesScalarValueType="NO"/>
+        <attribute name="trainingDate" optional="YES" attributeType="Date" usesScalarValueType="NO"/>
+        <relationship name="session" maxCount="1" deletionRule="Nullify" destinationEntity="TrainingHistory" inverseName="sessionItems" inverseEntity="TrainingHistory"/>
+        <relationship name="setItems" optional="YES" toMany="YES" deletionRule="Cascade" destinationEntity="TrainingSet" inverseName="set" inverseEntity="TrainingSet"/>
+    </entity>
+    <entity name="TrainingSet" representedClassName="TrainingSet" syncable="YES" codeGenerationType="class">
+        <attribute name="repetitions" optional="YES" attributeType="Decimal" defaultValueString="0.0"/>
+        <attribute name="setNumber" optional="YES" attributeType="Decimal" defaultValueString="0"/>
+        <attribute name="timeOfSet" optional="YES" attributeType="Date" usesScalarValueType="NO"/>
+        <relationship name="exercise" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="ExercisesModel" inverseName="exercise" inverseEntity="ExercisesModel"/>
+        <relationship name="muscleGroup" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="MuscleGroupModel" inverseName="muscle" inverseEntity="MuscleGroupModel"/>
+        <relationship name="set" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="TrainingSession" inverseName="setItems" inverseEntity="TrainingSession"/>
+    </entity>
+</model>
